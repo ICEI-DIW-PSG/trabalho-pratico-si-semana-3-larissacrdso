@@ -10,17 +10,17 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Larissa Cardoso Soares
+- Matricula: 902511
+- Proposta de projeto escolhida: Pessoas e Produções
+- Breve descrição sobre seu projeto: O projeto fala sobre a escritora Ali Hazelwood e suas obras.
 
 
 ## Print do(s) wireframe(s) criado
 
-[Figma] 
+![figma](image-1.png)
 
 
 ## Print da home-page criada
 
-<<  COLOQUE A IMAGEM AQUI >>
+![blog](image.png)
